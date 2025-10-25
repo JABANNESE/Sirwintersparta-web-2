@@ -1,0 +1,19 @@
+sirwintersparta.co.ke/
+├── **.git/** (Hidden folder for Git tracking)
+├── **admin/**
+│   ├── login.html             (Admin authentication page)
+│   └── index.html             (Admin dashboard/portal)
+├── **Assets/**
+│   ├── style.css              (Global CSS styles)
+│   ├── script.js              (Global JavaScript functions)
+│   └── api-config.js          (API configuration settings)
+├── about.html                 (The "About Us" page)
+├── blog.html                  (The blog listing page)
+├── booking.html               (🆕 NEW: Page for reservation/service booking)
+├── contact_.html              (The contact information page)
+├── Gallery.html               (The media/photo gallery page)
+├── index.html                 (The homepage)
+└── packages_.html             (The services and packages listing page)
+
+
+  
